@@ -8,7 +8,7 @@ class ClassroomFactory extends Factory
     public function definition(): array
     {
         return [
-            'name' => $this->faker->unique()->randomElement([
+            'name' => $this->faker->randomElement([
                 '10 PPLG 1',
                 '10 PPLG 2',
                 '11 PPLG 1',

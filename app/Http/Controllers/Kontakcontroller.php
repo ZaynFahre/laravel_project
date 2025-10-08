@@ -9,7 +9,7 @@ class KontakController extends Controller
     public function kontak()
     {
         $dataKontak = [
-            'email' => 'aldikkyarfian@gmail.com',
+            'email' => 'muhzay@gmail.com',
             'nomor' => '085328750007',
         ];
         return view('kontak', $dataKontak, [
